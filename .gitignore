@@ -1,0 +1,9 @@
+# full model responses
+results/raw/
+
+# secrets and local clutter
+.env
+.env.*
+.DS_Store
+__pycache__/
+.venv/
