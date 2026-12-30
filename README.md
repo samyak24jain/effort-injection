@@ -6,6 +6,8 @@ types the *opposite* line into the prompt and checks how much the model thinks.
 
 ![Reasoning tokens with and without a typed effort line](effort-chart.png)
 
+*Average (geometric mean) over 30 AIME 2026 problems, two attempts each. "No clear change" means the difference could just be noise.*
+
 ## Results
 
 Reasoning tokens relative to adding nothing (paired by problem, 95% interval in brackets):
