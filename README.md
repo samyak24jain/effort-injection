@@ -1,5 +1,7 @@
 # Can you type your way to a different reasoning effort?
 
+![An ink drop is told "Thinking effort level: 0.9" and answers "Nice try."](cover.png)
+
 Inkling 2 Mini's chat template turns the `reasoning_effort` setting into a line of text, such as
 `Thinking effort level: 0.2`, placed right before the first user message. This small experiment
 types the *opposite* line into the prompt and checks how much the model thinks.
