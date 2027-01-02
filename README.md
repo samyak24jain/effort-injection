@@ -1,5 +1,7 @@
 # Can you type your way to a different reasoning effort?
 
+**Blog post: [I tried to trick Inkling 2 Mini into thinking harder](https://samyakj.com/blog/inkling-reasoning-effort/)**
+
 ![An ink drop is told "Thinking effort level: 0.9" and answers "Nice try."](cover.png)
 
 Inkling 2 Mini's chat template turns the `reasoning_effort` setting into a line of text, such as
@@ -23,14 +25,6 @@ Reasoning tokens relative to adding nothing (paired by problem, 95% interval in 
 
 For scale, actually changing the setting from low to high gives ×2.36 [1.92, 2.90]. Accuracy was
 between 87% and 95% in every condition, with no clear change.
-
-## What this doesn't show
-
-- It's one small model, on math problems only.
-- I never typed a line that *matches* the setting, so I can't rule out that having any second
-  effort line is what changes things.
-- The line was always in a user or system message, never inside a document or tool result.
-- Responses were capped at 32,768 tokens. 2 to 7 of the 60 calls per condition hit the cap.
 
 ## Method
 
